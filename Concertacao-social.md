@@ -1,0 +1,5 @@
+**Riquezas naturais: uma maldição inevitável?**
+
+A abundância de recursos naturais é intuitivamente considerada uma bênção. Contudo, há algumas décadas, tem-se argumentado que grandes dotações de recursos naturais – em especial, óleo, gás e minerais – podem, na verdade, tornar-se uma maldição, que, com frequência, conduz ao lento crescimento econômico e a disputas redistributivas.
+Nesse contexto, o Banco Mundial deu início a uma inovação nas contas nacionais, de modo a capturar o conjunto de ativos que melhor mede o processo de desenvolvimento. Esse trabalho resultou em um conjunto de riquezas contabilizadas dentro de um período de dez anos (1995-2005), para mais de 120 países.
+Neste artigo, esses dados serão analisados com o objetivo de revisitar algumas das conclusões alcançadas na literatura sobre a relação entre abundância de recursos naturais e crescimento econômico. A principal conclusão desse esforço é de que não há evidências claras que permitam afirmar, de forma determinista, que a abundância de recursos naturais é uma maldição ou uma bênção. Portanto, o seu efeito em um país depende de outros determinantes.
