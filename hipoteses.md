@@ -1,0 +1,3 @@
+
+**Hipoteses**
+Para testar a influência do Produto Interno Bruto e da Taxa de Juros Real  podemos formular uma hipotese nula de que o PIB influencia positivamente o Investimento Privado contra uma hipotese alternativa de que o PIB nao influencia positivamente o Investimento Privado. Podemos formular uma hipotese nula de que a Taxa de Juros Real influencia negativamente o Investimento Privado contra uma hipotese alternativa de que a Taxa de Juros Real não influencia negativamente o Investimento Privado. Assim como formular uma hipotesese nula de que o PIB e a Taxa de Juros Real influenciam conjuntamente  o Investimento Privado contra uma hipotese alternativa de que o PIB e a Taxa de Juros Real nao influenciam conjuntamente  o Investimento Privado.
