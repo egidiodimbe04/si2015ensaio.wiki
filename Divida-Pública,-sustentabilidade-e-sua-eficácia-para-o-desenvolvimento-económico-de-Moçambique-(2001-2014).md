@@ -1,0 +1,3 @@
+**Divida Pública, sustentabilidade e sua eficácia para o desenvolvimento económico de Moçambique (2001-2014)**
+
+O endividamento público tem mostrado uma tendência crescente nos últimos anos (2011-2014) e próximo do limiar da insustentabilidade acompanhado por um fraco desenvolvimento sócio-económico do país. Que factores explicam o actual crescimento acelerado do endividamento público e qual é o seu papel no desenvolvimento económico de Moçambique?
